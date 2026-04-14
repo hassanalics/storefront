@@ -3,7 +3,7 @@
 import { useState, useTransition } from "react";
 import { Trash2, Star } from "lucide-react";
 import { Button } from "@/ui/components/ui/button";
-import { deleteAddress, setDefaultAddress } from "@/app/[channel]/(main)/account/actions";
+import { deleteAddress, setDefaultAddress } from "@/app/(shop)/[channel]/(main)/account/actions";
 
 type DeleteProps = {
 	addressId: string;

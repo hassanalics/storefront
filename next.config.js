@@ -1,3 +1,5 @@
+import { withPayload } from "@payloadcms/next/withPayload";
+// import { withPayload } from "@payloadcms/next/withPayload";
 /** @type {import('next').NextConfig} */
 const config = {
 	// Cache Components (Partial Prerendering)
@@ -92,4 +94,4 @@ const config = {
 	},
 };
 
-export default config;
+export default withPayload(withPayload(config));

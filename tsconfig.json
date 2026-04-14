@@ -26,7 +26,8 @@
 		],
 		"paths": {
 			"@/*": ["./src/*"],
-			"@ui/*": ["./src/components/*"]
+			"@ui/*": ["./src/components/*"],
+			"@payload-config": ["./src/payload.config.ts"]
 		},
 		"types": ["react-dom/canary"]
 	},

@@ -1,5 +1,5 @@
 /* postcss-import inlines this BEFORE Tailwind processes */
-@import "../styles/brand.css";
+@import "../../styles/brand.css";
 
 @tailwind base;
 @tailwind components;
